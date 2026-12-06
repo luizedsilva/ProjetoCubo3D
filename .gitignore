@@ -1,0 +1,13 @@
+# Saídas de compilação
+build/
+dist/
+
+# Configurações locais do NetBeans
+nbproject/private/
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store
+
+# Ferramenta de modernização do VS Code
+.github/modernize/
